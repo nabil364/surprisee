@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffe5ef">
+  <meta name="description" content="A little pixel-art surprise made with love.">
+  <title>A Little Pixel Love ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+  <div class="sparkle sparkle-three" aria-hidden="true">✦</div>
+
+  <main class="page-shell">
+    <header class="page-header">
+      <p class="eyebrow"><span class="tiny-heart">♥</span> A LITTLE PIXEL SURPRISE <span class="tiny-heart">♥</span></p>
+      <h1>Just for you <span>♡</span></h1>
+      <p class="subtitle">A tiny pixel world, made to make you smile.</p>
+    </header>
+
+    <section class="gift-card" aria-label="Interactive pixel portrait">
+      <div class="card-topline">
+        <span class="status-dot"></span>
+        <span>PLAYER 1: MY FAVOURITE PERSON</span>
+        <span class="top-heart" aria-hidden="true">♥</span>
+      </div>
+
+      <div class="portrait-stage" id="portraitStage">
+        <div class="orbit-heart heart-a" aria-hidden="true">♥</div>
+        <div class="orbit-heart heart-b" aria-hidden="true">♥</div>
+        <div class="orbit-heart heart-c" aria-hidden="true">♡</div>
+        <div class="orbit-heart heart-d" aria-hidden="true">♥</div>
+
+        <div class="portrait-frame">
+          <img class="portrait" src="assets/pixel-girl.png" alt="A 16-bit pixel-art portrait inspired by the photo" draggable="false">
+
+          <!-- These eye layers sit over the illustrated eyes so their pupils can follow input. -->
+          <div class="eye eye-left" aria-hidden="true">
+            <span class="iris"><span class="pupil"></span><span class="shine"></span></span>
+          </div>
+          <div class="eye eye-right" aria-hidden="true">
+            <span class="iris"><span class="pupil"></span><span class="shine"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="speech-bubble">
+        <span class="bubble-heart" aria-hidden="true">♥</span>
+        <span>Hey, you're my favourite person!</span>
+        <span class="bubble-heart" aria-hidden="true">♥</span>
+      </div>
+
+      <p class="hint"><span class="hint-icon">↗</span> Move your cursor or touch the portrait — her eyes will follow you!</p>
+
+      <div class="button-row">
+        <button class="action-button primary" id="noteButton" type="button">Open my little note <span>♡</span></button>
+        <button class="action-button secondary" id="musicButton" type="button" aria-pressed="false">♫ Music: OFF</button>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>Made with a little extra love <span>♥</span></p>
+      <p class="footer-small">A tiny reminder that someone is thinking of you.</p>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="noteModal" hidden>
+    <section class="note-modal" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+      <button class="close-button" id="closeNote" type="button" aria-label="Close note">×</button>
+      <p class="note-stamp">✿ A NOTE FOR YOU ✿</p>
+      <h2 id="noteTitle">You make ordinary days special.</h2>
+      <p class="note-copy">Just a little pixel version of you, because even the tiniest things remind me of you. Keep smiling, keep being yourself, and remember that you are someone's favourite person. ♡</p>
+      <div class="note-footer">Sending you a pocketful of hearts <span>♥ ♥ ♥</span></div>
+    </section>
+  </div>
+
+  <noscript><p class="noscript">Please enable JavaScript to make the eyes move.</p></noscript>
+</body>
+</html>
